@@ -12,3 +12,9 @@ Welcome to the rus-lift wiki!
 
 <img width="1364" height="604" alt="2" src="https://github.com/user-attachments/assets/10a772a8-ce80-4db6-a3ff-dd9de371486e" />
 
+Заходим в DHCP сервер подсети Лифтов и создаём резервирование.
+1. Указать Физический адрес устройства.
+2. Вставляем МАС адрес устройства, который копировали в 6 пункте прошлого действия.
+3. прописываем IP адрес, который прописали в пункте 2 прошлого действия
+
+<img width="825" height="792" alt="3" src="https://github.com/user-attachments/assets/2296e340-11d8-4106-a9a2-a16125c35072" />
