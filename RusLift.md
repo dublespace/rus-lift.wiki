@@ -17,4 +17,4 @@ Welcome to the rus-lift wiki!
 2. Вставляем МАС адрес устройства, который копировали в 6 пункте прошлого действия.
 3. прописываем IP адрес, который прописали в пункте 2 прошлого действия
 
-<img width="825" height="792" alt="3" src="https://github.com/user-attachments/assets/2296e340-11d8-4106-a9a2-a16125c35072" />
+<img width="825" height="792" alt="3" src="https://github.com/user-attachments/assets/0351c587-2d2c-4f53-8424-538389c66361" />
